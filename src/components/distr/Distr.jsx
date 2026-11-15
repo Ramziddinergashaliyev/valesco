@@ -205,7 +205,9 @@ const Distr = () => {
 
                   <AccordionDetails className='distr-result-bottom'>
                     <span>{t("address")}</span>
+
                     <p className='distr-result-bottom-text'>{el?.title}</p>
+
                     <div className="distr-result-info">
                       <div className="distr-result-info-left">
                         <span className='distr-result-info-span'>{t("телефона")}</span>

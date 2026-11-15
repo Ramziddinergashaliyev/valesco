@@ -172,7 +172,6 @@ const SingleProduct = () => {
         return oilCategories.some(cat =>
             categoryTitleRu === cat.ru || categoryTitleEn === cat.en
         )
-
     }, [byData?.category])
 
     const relatedProducts = useMemo(() => {

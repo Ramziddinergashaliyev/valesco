@@ -13,6 +13,7 @@ const Banner = () => {
     return (
         <div className='banner'>
             <div className="banner__container container">
+
                 <div className="banner__top">
                     <h2 className='banner__top-title'>{t("Почему Valesco")}</h2>
 
@@ -33,6 +34,7 @@ const Banner = () => {
                         ))
                     }
                 </div>
+
             </div>
         </div>
     )

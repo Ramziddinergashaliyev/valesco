@@ -62,6 +62,7 @@ const Contact = () => {
 
           <div className="contact-form-left-box">
             <IoLocationOutline />
+
             <div className="contact-form-left-box-info">
               <h3 className="contact-form-left-box-info-title">{t("Address")}</h3>
               <p className="contact-form-left-box-info-text">{t("Republic")}</p>
@@ -123,7 +124,6 @@ const Contact = () => {
             <label htmlFor="">
               <input required name='country' onChange={handleChange} value={formData.country} placeholder={t('Country')} type="text" />
             </label>
-
           </div>
 
           <div className="contact-form-right-bottom">

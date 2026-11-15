@@ -25,42 +25,34 @@ import rs16 from "../../assets/icon/v8-1.webp"
 import file from "../../assets/pdf/v-catalog.pdf"
 
 const CATEGORY = [
-
   {
     image: rs13,
     bgImage: rs14,
   },
-
   {
     image: rs1,
     bgImage: rs2,
   },
-
   {
     image: rs3,
     bgImage: rs4,
   },
-
   {
     image: rs7,
     bgImage: rs8,
   },
-
   {
     image: rs11,
     bgImage: rs12,
   },
-
   {
     image: rs5,
     bgImage: rs6,
   },
-
   {
     image: rs9,
     bgImage: rs10,
   },
-
   {
     image: rs15,
     bgImage: rs16,

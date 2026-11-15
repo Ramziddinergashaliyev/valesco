@@ -280,6 +280,7 @@ const Product = ({ data, loading, title }) => {
                                 <img src={img2} alt="product-col-img" />
                             </button>
                         )}
+
                         <button
                             onClick={() => setHide(true)}
                             className={`product-filter-right-info ${hide ? 'active' : ''}`}
@@ -288,7 +289,6 @@ const Product = ({ data, loading, title }) => {
                         </button>
                     </div>
                 </div>
-
                 {
                     title === "Моторные масла для легковой и легкой коммерческой техники" || title === "Motor oils for passenger cars and light commercial vehicles"
                         ?
