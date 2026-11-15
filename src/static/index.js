@@ -882,7 +882,7 @@ export const newsDataEn = [
                 location: 'Dubai Exhibition Centre (DEC), Expo City Dubai, UAE.',
                 description: 'At Automechanika Dubai 2026, the Valesco team welcomed visitors, partners and automotive industry professionals to our stand, where we showcased our range of automotive lubricants and technical fluids, including engine oils, transmission fluids, antifreeze, brake fluids and hydraulic oils. The exhibition gave us an opportunity to answer questions about our products, exchange insights with distributors and workshop professionals, and discuss distribution opportunities in new markets. We sincerely thank everyone who visited our stand and took the time to meet the Valesco team. We look forward to continuing the conversations we started in Dubai and building new partnerships.',
                 images: [dubaiOne, dubaiTwo, dubaiThree, dubaiFour],
-                position: 'right'
+                position: 'left'
             },
             {
                 id: 'tashkent',
