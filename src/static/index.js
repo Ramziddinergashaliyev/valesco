@@ -132,7 +132,6 @@ import tashFour from "../assets/news26/tashkent/four.webp"
 import tashFife from "../assets/news26/tashkent/fife.webp"
 
 // Dubai 2026
-
 import dubaiOne from "../assets/news26/dubai/one.webp"
 import dubaiTwo from "../assets/news26/dubai/two.webp"
 import dubaiThree from "../assets/news26/dubai/three.webp"
@@ -550,7 +549,7 @@ export const newsData = [
                 location: 'Выставочный центр Дубая (DEC), Expo City Dubai, ОАЭ.',
                 description: 'На выставке Автомеханика Дубай 2026 команда Valesco приветствовала посетителей, партнёров и специалистов автомобильной отрасли на нашем стенде, где мы представили линейку автомобильных смазочных материалов и технических жидкостей, включая моторные масла, трансмиссионные жидкости, антифриз, тормозные жидкости и гидравлические масла. Выставка дала нам возможность ответить на вопросы о нашей продукции, обменяться опытом с дистрибьюторами и специалистами автосервисов, а также обсудить возможности дистрибуции на новых рынках. Мы искренне благодарим всех, кто посетил наш стенд и уделил время встрече с командой Valesco. Мы рады продолжить диалог, начатый в Дубае, и выстраивать новые партнёрства.',
                 images: [dubaiOne, dubaiTwo, dubaiThree, dubaiFour],
-                position: 'left'
+                position: 'right'
             },
             {
                 id: 'tashkent',
@@ -558,7 +557,7 @@ export const newsData = [
                 location: 'Central Asian Expo (CAEx), Ташкент, Узбекистан.',
                 description: 'Во время выставки Автомеханика Ташкент команда Valesco приветствовала посетителей, партнёров и профессионалов автомобильной отрасли на стенде AM-262, где были представлены наши автомобильные масла и технические жидкости. Мероприятие стало отличной возможностью познакомить гостей с нашей продукцией, обменяться отраслевым опытом, укрепить существующие партнёрские связи и наладить новые деловые контакты со специалистами автомобильного сектора. Мы искренне благодарим всех, кто посетил наш стенд и нашёл время для встречи с командой Valesco. Мы с нетерпением ждём новых партнёрств и дальнейшего совместного пути. Valesco — автомобильные масла и жидкости, разработанные для надёжной работы.',
                 images: [tashTwo, tashThree, tashFour, tashFife],
-                position: 'right'
+                position: 'left'
             },
             {
                 id: 'frankfurt',
@@ -566,7 +565,7 @@ export const newsData = [
                 location: 'Выставочный центр Messe Frankfurt',
                 description: 'Аутомеханика Франкфурт — одна из ведущих мировых выставок автомобильного вторичного рынка, которая собирает производителей, дистрибьюторов, покупателей и профессионалов отрасли со всего мира. В рамках мероприятия компания Valesco представила свой ассортимент высокоэффективных моторных масел, трансмиссионных жидкостей, антифриза и автомобильных смазочных материалов, укрепив международные партнёрства и расширив своё присутствие на мировом автомобильном рынке.',
                 images: [frankTwo, frankThree, frankFour, frankFife],
-                position: 'left'
+                position: 'right'
             },
             {
                 id: 'astana',
@@ -574,7 +573,7 @@ export const newsData = [
                 location: 'Астана, Казахстан',
                 description: 'Automechanika Astana — один из ключевых автосалонов в Центральной Азии, объединяющий профессионалов, дистрибьюторов и лидеров автомобильной индустрии со всего региона. В ходе мероприятия компания Valesco продемонстрировала свой ассортимент высокоэффективных моторных масел и автомобильных смазочных материалов, укрепив партнерские отношения и расширив свое присутствие на рынке Центральной Азии',
                 images: [one26, two26, three26, four26],
-                position: 'right'
+                position: 'left'
             }
         ]
     },
@@ -882,7 +881,7 @@ export const newsDataEn = [
                 location: 'Dubai Exhibition Centre (DEC), Expo City Dubai, UAE.',
                 description: 'At Automechanika Dubai 2026, the Valesco team welcomed visitors, partners and automotive industry professionals to our stand, where we showcased our range of automotive lubricants and technical fluids, including engine oils, transmission fluids, antifreeze, brake fluids and hydraulic oils. The exhibition gave us an opportunity to answer questions about our products, exchange insights with distributors and workshop professionals, and discuss distribution opportunities in new markets. We sincerely thank everyone who visited our stand and took the time to meet the Valesco team. We look forward to continuing the conversations we started in Dubai and building new partnerships.',
                 images: [dubaiOne, dubaiTwo, dubaiThree, dubaiFour],
-                position: 'left'
+                position: 'right'
             },
             {
                 id: 'tashkent',
