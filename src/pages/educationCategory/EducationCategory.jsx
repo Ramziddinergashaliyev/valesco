@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
-import './EducationCategory.scss'
+import './educationCategory.scss'
 import { getCategory } from '../../static'
 
 const ArrowIcon = () => (

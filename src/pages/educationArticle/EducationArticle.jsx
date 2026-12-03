@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
-import './EducationArticle.scss'
+import './educationArticle.scss'
 import { getArticle } from '../../static'
 
 const EducationArticle = () => {

@@ -909,7 +909,7 @@ export const newsDataEn = [
         category: "News",
         world: [""],
         title: "Valesco Participates in the “New Uzbekistan: Crossroads of Global Markets” International Business Forum",
-        description: [""],
+        description: ["Valesco took part in the “New Uzbekistan: Crossroads of Global Markets” international business forum in Tashkent, joining representatives of Uzbekistan’s manufacturing and export sectors. The opening day brought together more than 3,000 participants from nearly 80 countries. Exhibition stands organised by the Trade Development Company introduced visitors to products manufactured in Uzbekistan and provided an opportunity to learn more about local producers and their export capabilities."],
         date: "30 November – 3 December, 2026",
         img: uzbOne,
         image: [],
@@ -917,17 +917,14 @@ export const newsDataEn = [
             {
                 texts: [
                     {
-                        type: "paragraph", text: "Valesco took part in the “New Uzbekistan: Crossroads of Global Markets” international business forum in Tashkent, joining representatives of Uzbekistan’s manufacturing and export sectors. The opening day brought together more than 3,000 participants from nearly 80 countries. Exhibition stands organised by the Trade Development Company introduced visitors to products manufactured in Uzbekistan and provided an opportunity to learn more about local producers and their export capabilities."
-                    },
-                    {
                         type: "paragraph", text: "For Valesco, the forum’s focus on international trade connects directly with our work in automotive lubricants and technical fluids. Manufactured in Uzbekistan, our product range includes engine oils for passenger cars, light commercial vehicles and diesel engines, alongside transmission oils, hydraulic oils, brake fluids, antifreeze and windscreen washer fluids. We serve a market in which distributors, retailers and service professionals need clear product information to select suitable options for their customers."
-                    }
+                    },
+                    { type: "paragraph", text: "Choosing a lubricant supplier involves more than comparing viscosity grades or packaging. Potential partners need to understand the available product range, its intended applications and the specifications associated with each formulation. Vehicle types, operating conditions and maintenance requirements differ between markets, making these details an important starting point for discussions about supply and distribution." },
                 ],
                 images: [uzbOne, uzbTwo, uzbThree, uzbFour, uzbFife],
             },
             {
                 texts: [
-                    { type: "paragraph", text: "Choosing a lubricant supplier involves more than comparing viscosity grades or packaging. Potential partners need to understand the available product range, its intended applications and the specifications associated with each formulation. Vehicle types, operating conditions and maintenance requirements differ between markets, making these details an important starting point for discussions about supply and distribution." },
                     {
                         type: "paragraph", text: "International forums provide an opportunity to bring manufacturers and prospective partners together around those practical questions. For Valesco, understanding local demand helps identify which products may be relevant to a particular market and what information partners need when evaluating the range. These conversations can support the development of lasting commercial relationships built on clear requirements and consistent communication."
                     },
