@@ -2,9 +2,11 @@ import React, { lazy, Suspense } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import Leazy from "./components/leazy/Leazy";
 import { ToastContainer } from "react-toastify";
-import BlogPage from "./pages/blogPage/BlogPage";
 import ArticlePage from "./pages/blogPage/ArticlePage";
 import PopupModal from "./components/popupModal/PopupModal";
+import EducationHub from "./pages/educationhub/EducationHub";
+import EducationCategory from "./pages/educationCategory/EducationCategory";
+import EducationArticle from "./pages/educationArticle/EducationArticle";
 
 const Layout = lazy(() => import("./components/layout/Layout"));
 const Home = lazy(() => import("./pages/home/Home"));
@@ -75,8 +77,10 @@ const App = () => {
             <Route path="catalogProduct" element={<CatalogProduct />} />
             <Route path="market-pleace" element={<Market />} />
             <Route path="news-single/:id" element={<NewsSingle />} />
-            <Route path="blog" element={<BlogPage />} />
             <Route path="blog/:slug" element={<ArticlePage />} />
+            <Route path="/education" element={<EducationHub />} />
+            <Route path="/education/:categoryId" element={<EducationCategory />} />
+            <Route path="/education/:categoryId/:articleId" element={<EducationArticle />} />
           </Route>
         </Routes>
 

@@ -171,6 +171,7 @@ const About = () => {
           </div>
 
           <div className="about-imgs-rowe">
+
             <div className="about-imgs-rowe-card">
               <img src={icons3} alt="" />
               <h2 className="about-imgs-rowe-card-title">{counts.staff}</h2>
@@ -188,6 +189,7 @@ const About = () => {
               <h2 className="about-imgs-rowe-card-title">{counts.products}</h2>
               <p className="about-imgs-rowe-card-text">{t("Products")}</p>
             </div>
+
           </div>
 
           <NavLink className='about-imgs-right-btn' to={"/contact"}>{("Contact Us")}<MdArrowOutward /></NavLink>

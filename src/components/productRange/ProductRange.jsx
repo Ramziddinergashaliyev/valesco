@@ -144,6 +144,7 @@ const ProductRange = ({ hide }) => {
           </div>
         )}
 
+
         {isLoading ? (
           <CatalogLoading />
         ) : (

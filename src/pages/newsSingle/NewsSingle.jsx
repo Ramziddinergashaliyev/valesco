@@ -8,7 +8,6 @@ import { Navigation, Pagination, Autoplay } from 'swiper/modules'
 import 'swiper/css'
 import 'swiper/css/navigation'
 import 'swiper/css/pagination'
-
 import './newsSingle.scss'
 
 const TiltImage = ({ src, alt, className, style, onClick }) => {

@@ -138,6 +138,13 @@ import dubaiThree from "../assets/news26/dubai/three.webp"
 import dubaiFour from "../assets/news26/dubai/four.webp"
 import dubaiMain from "../assets/news26/dubai/main.webp"
 
+// uzb 2026
+import uzbOne from "../assets/uzb/one.webp"
+import uzbTwo from "../assets/uzb/two.webp"
+import uzbThree from "../assets/uzb/three.webp"
+import uzbFour from "../assets/uzb/four.webp"
+import uzbFife from "../assets/uzb/fife.webp"
+
 export const CATEGORY = [
     {
         id: 1,
@@ -534,6 +541,38 @@ export const NEW = [
 
 export const newsData = [
     {
+        id: 11,
+        category: "Новости",
+        world: [""],
+        title: "Valesco принимает участие в международном бизнес-форуме «Новый Узбекистан: перекрёсток мировых рынков»",
+        description: ["Компания Valesco приняла участие в международном бизнес-форуме «Новый Узбекистан: перекрёсток мировых рынков» в Ташкенте, где встретилась с представителями производственного и экспортного секторов Узбекистана. В первый день форума собрались более 3 000 участников почти из 80 стран. Выставочные стенды, организованные Компанией по развитию торговли, познакомили посетителей с продукцией, произведённой в Узбекистане, и дали возможность узнать больше о местных производителях и их экспортных возможностях."],
+        date: "30 ноября – 3 декабря 2026 г.",
+        img: uzbOne,
+        image: [],
+        sections: [
+            {
+                texts: [
+                    {
+                        type: "paragraph", text: "Для Valesco акцент форума на международной торговле напрямую связан с нашей работой в сфере автомобильных масел и технических жидкостей. Наш ассортимент, произведённый в Узбекистане, включает моторные масла для легковых автомобилей, лёгкого коммерческого транспорта и дизельных двигателей, а также трансмиссионные и гидравлические масла, тормозные жидкости, антифризы и жидкости для омывания стёкол. Мы работаем на рынке, где дистрибьюторам, розничным продавцам и специалистам по обслуживанию необходима чёткая информация о продукции, чтобы подобрать подходящие решения для своих клиентов."
+                    },
+                    { type: "paragraph", text: "Выбор поставщика смазочных материалов — это не только сравнение классов вязкости или вида упаковки. Потенциальным партнёрам важно понимать доступный ассортимент, область применения продукции и спецификации, соответствующие каждой рецептуре. Типы транспортных средств, условия эксплуатации и требования к обслуживанию различаются от рынка к рынку, поэтому эти сведения являются важной отправной точкой для обсуждения вопросов поставок и дистрибуции." },
+                ],
+                images: [uzbOne, uzbTwo, uzbThree, uzbFour, uzbFife],
+            },
+            {
+                texts: [
+                    {
+                        type: "paragraph", text: "Международные форумы позволяют производителям и потенциальным партнёрам обсудить именно эти практические вопросы. Для Valesco понимание местного спроса помогает определить, какая продукция может быть востребована на конкретном рынке и какая информация нужна партнёрам при оценке ассортимента. Такие беседы способствуют развитию долгосрочных коммерческих отношений, основанных на чётких требованиях и последовательной коммуникации."
+                    },
+                    {
+                        type: "paragraph", text: "Мы будем рады запросам от дистрибьюторов смазочных материалов, автомобильных розничных сетей, оптовых поставщиков и компаний, заинтересованных в закупке автомобильных масел и жидкостей из Узбекистана. Чтобы запросить каталог продукции Valesco, узнать о спецификациях и вариантах упаковки или обсудить возможности дистрибуции на вашем рынке, свяжитесь с нашей командой по адресу info@gpggroup.uz."
+                    }
+                ],
+                images: [],
+            },
+        ],
+    },
+    {
         id: 6,
         category: "Новости",
         world: ["Автомеханика Дубай", "Автомеханика Ташкент", "Автомеханика Франкфурт", "Автомеханика Astana"],
@@ -866,6 +905,41 @@ export const newsData = [
 
 export const newsDataEn = [
     {
+        id: 11,
+        category: "News",
+        world: [""],
+        title: "Valesco Participates in the “New Uzbekistan: Crossroads of Global Markets” International Business Forum",
+        description: [""],
+        date: "30 November – 3 December, 2026",
+        img: uzbOne,
+        image: [],
+        sections: [
+            {
+                texts: [
+                    {
+                        type: "paragraph", text: "Valesco took part in the “New Uzbekistan: Crossroads of Global Markets” international business forum in Tashkent, joining representatives of Uzbekistan’s manufacturing and export sectors. The opening day brought together more than 3,000 participants from nearly 80 countries. Exhibition stands organised by the Trade Development Company introduced visitors to products manufactured in Uzbekistan and provided an opportunity to learn more about local producers and their export capabilities."
+                    },
+                    {
+                        type: "paragraph", text: "For Valesco, the forum’s focus on international trade connects directly with our work in automotive lubricants and technical fluids. Manufactured in Uzbekistan, our product range includes engine oils for passenger cars, light commercial vehicles and diesel engines, alongside transmission oils, hydraulic oils, brake fluids, antifreeze and windscreen washer fluids. We serve a market in which distributors, retailers and service professionals need clear product information to select suitable options for their customers."
+                    }
+                ],
+                images: [uzbOne, uzbTwo, uzbThree, uzbFour, uzbFife],
+            },
+            {
+                texts: [
+                    { type: "paragraph", text: "Choosing a lubricant supplier involves more than comparing viscosity grades or packaging. Potential partners need to understand the available product range, its intended applications and the specifications associated with each formulation. Vehicle types, operating conditions and maintenance requirements differ between markets, making these details an important starting point for discussions about supply and distribution." },
+                    {
+                        type: "paragraph", text: "International forums provide an opportunity to bring manufacturers and prospective partners together around those practical questions. For Valesco, understanding local demand helps identify which products may be relevant to a particular market and what information partners need when evaluating the range. These conversations can support the development of lasting commercial relationships built on clear requirements and consistent communication."
+                    },
+                    {
+                        type: "paragraph", text: "We welcome enquiries from lubricant distributors, automotive retailers, wholesale suppliers and businesses interested in sourcing automotive oils and fluids from Uzbekistan. To request the Valesco product catalogue, enquire about specifications and packaging options, or discuss distribution opportunities in your market, contact our team at info@gpggroup.uz."
+                    }
+                ],
+                images: [],
+            },
+        ],
+    },
+    {
         id: 6,
         category: "News",
         world: ["Automechanika Dubai", "Automechanika Tashkent", "Automechanika Frankfurt", "Automechanika Astana"],
@@ -1197,3 +1271,190 @@ export const newsDataEn = [
         ]
     },
 ]
+
+const img = (name) => `/images/education/${name}`
+
+export const educationData = {
+    heroTitle: 'Education & Knowledge Hub',
+    hero: img('hero.jpg'),
+    heading: 'Everything a car owner should know',
+    intro: 'Click through these categories for clear, trustworthy and practical information.',
+
+    categories: [
+        {
+            id: 'know-your-oil',
+            crumb: 'Know Your Oil',
+            title: "Motor Oil FAQ's & Viscosity Guide",
+            text: "FAQ's, viscosities & engine oil guide",
+            image: img('faq.jpg'),
+            hero: img('faq-hero.jpg'),
+            heroTitle: 'Know Your Oil with Our Engine Oil Guide',
+            intro: 'Read our engine oil guide and get facts on motor oil. Our information will help you get to know your car better and keep it performing at its best.',
+            articles: [
+                {
+                    id: '0w-motor-oil-and-viscosity-faqs',
+                    title: '0W Motor Oil and Viscosity FAQs',
+                    text: 'Learn about 0W motor oil and viscosity by reviewing these common questions that consumers have regarding both topics.',
+                    image: img('0w-faq.jpg'),
+                    intro: 'Learn about 0W motor oil and viscosity by reviewing these common questions that consumers have regarding both topics.',
+                    content: [
+                        "0W motor oils are the latest viscosity within the motor oil category and are formulated to meet the demands of today's modern engines. As newer engines are built smaller and running hotter, a thinner weight oil such as 0W provides protection to critical engine parts, while also providing other benefits such as fuel economy and extreme temperature performance.",
+                    ],
+                    sections: [
+                        {
+                            title: 'Why Choose A 0W (Zero-W) Vis-Grade Motor Oil?',
+                            faqs: [
+                                {
+                                    question: 'What do the numbers mean on motor oil?',
+                                    answer: 'The numbers are the SAE viscosity grade. In 0W-20, the first number (with the W for winter) shows how the oil flows when cold, and the second shows its thickness at normal operating temperature.',
+                                },
+                                {
+                                    question: 'What is Multi-weight (or Multi-Grade) motor oil and what is the meaning of Viscosity Grade?',
+                                    answer: 'Multi-grade oil behaves like a thin oil when cold and a thicker oil when hot, so one oil protects the engine across a wide temperature range. The viscosity grade is the SAE rating that describes this behavior.',
+                                },
+                                {
+                                    question: 'What is a 0W motor oil and what are the benefits?',
+                                    answer: '0W oils flow very easily at low temperatures and reach critical parts faster at cold start. This helps reduce wear, supports fuel economy and performs well in extreme cold.',
+                                },
+                                {
+                                    question: "Why is Pennzoil's Natural Gas base oil optimal for development of 0W oils?",
+                                    answer: 'A very pure and consistent base oil helps low-viscosity oils stay stable under heat and stress, which is exactly what 0W formulations need.',
+                                },
+                                {
+                                    question: 'Are 0W oils suitable for use with older engines?',
+                                    answer: "Often yes, but always follow the viscosity grade in your owner's manual. If it doesn't list a 0W grade, check with the manufacturer or a technician before switching.",
+                                },
+                                {
+                                    question: 'Why are OEMs recommending the use of SAE 0W-20 and 0W-16 motor oils?',
+                                    answer: 'Modern engines are built with tighter tolerances and run hotter. Automakers choose thinner oils to improve fuel economy and meet efficiency regulations while still protecting engine parts.',
+                                },
+                                {
+                                    question: 'What are the benefits of using 0W motor oils?',
+                                    answer: 'Faster lubrication at cold start, better cold-weather performance, improved fuel economy and reliable protection for modern engines.',
+                                },
+                            ],
+                        },
+                    ],
+                },
+                {
+                    id: 'extend-oil-drain-interval',
+                    title: "Should You Extend Your Vehicle's Oil Drain Interval?",
+                    text: "Extending your vehicle's oil drain interval isn't necessarily a good thing.",
+                    image: img('know-your-oil.jpg'),
+                    intro: "Extending your vehicle's oil drain interval isn't necessarily a good thing.",
+                    content: [
+                        'Oil slowly loses its ability to protect as it collects heat, fuel, moisture and contaminants. Stretching the interval beyond what the manufacturer recommends can lead to sludge, wear and lower efficiency.',
+                        "Follow your owner's manual and consider your driving conditions: short trips, towing and extreme temperatures all call for shorter intervals.",
+                    ],
+                },
+                {
+                    id: 'api-sn-plus',
+                    title: 'What You Need To Know About API SN PLUS',
+                    text: "Learn everything you need to know about the American Petroleum Institute's (API) new motor oil specification, SN PLUS, developed for turbocharged engines.",
+                    image: img('api-sn-plus.jpg'),
+                    intro: "Learn everything you need to know about the American Petroleum Institute's (API) new motor oil specification, SN PLUS, developed for turbocharged engines.",
+                    content: [
+                        'API SN PLUS adds extra protection against low-speed pre-ignition (LSPI), a problem that can affect turbocharged direct-injection engines.',
+                    ],
+                },
+                {
+                    id: 'what-is-motor-oil',
+                    title: 'What Is Motor Oil?',
+                    text: 'Find out what modern engine oil additives are, how engine oil works, and how it provides protection over a wide temperature range.',
+                    image: img('what-is-motor-oil.jpg'),
+                    intro: 'Find out what modern engine oil additives are, how engine oil works, and how it provides protection over a wide temperature range.',
+                    content: [
+                        'Motor oil is made of a base oil and a package of additives. It lubricates moving parts, carries heat away, keeps the engine clean and protects against corrosion.',
+                    ],
+                },
+            ],
+        },
+
+        {
+            id: 'oil-change-and-maintenance',
+            crumb: 'Oil Change & Maintenance',
+            title: 'Oil Change & Maintenance (DIY & Service)',
+            text: 'Intervals, filters & maintenance tips',
+            image: img('maintenance.jpg'),
+            hero: img('maintenance-hero.jpg'),
+            heroTitle: 'Oil Change & Maintenance',
+            intro: 'Everything you need to keep your engine healthy, whether you do it yourself or visit a service center.',
+            articles: [
+                {
+                    id: 'how-often-to-change-oil',
+                    title: 'How Often Should You Change Your Oil?',
+                    text: 'Intervals depend on your engine, oil type and driving habits.',
+                    image: img('oil-change.jpg'),
+                    intro: 'Intervals depend on your engine, oil type and driving habits.',
+                    sections: [
+                        {
+                            title: 'Oil change intervals',
+                            faqs: [
+                                {
+                                    question: 'How do I know when my oil needs changing?',
+                                    answer: "Check your owner's manual and your car's oil life monitor, if it has one. Dark, gritty oil or a low oil level are also signs it's time.",
+                                },
+                                {
+                                    question: 'Does driving style change the interval?',
+                                    answer: 'Yes. Short trips, heavy traffic, towing and extreme heat or cold are considered severe service and call for more frequent changes.',
+                                },
+                            ],
+                        },
+                    ],
+                },
+                {
+                    id: 'choosing-an-oil-filter',
+                    title: 'Choosing an Oil Filter',
+                    text: 'Filters, fitment and maintenance tips.',
+                    image: img('oil-filter.jpg'),
+                    intro: 'A good filter keeps contaminants out of your engine between oil changes.',
+                    content: [
+                        "Always choose a filter that matches your vehicle's specifications and replace it with every oil change.",
+                    ],
+                },
+            ],
+        },
+
+        {
+            id: 'oil-experts-tests-and-compliance',
+            crumb: 'Experts & Compliance',
+            title: 'Oil Experts, Tests & Compliance',
+            text: 'Industry standards and expert insights',
+            image: img('experts.jpg'),
+            hero: img('experts-hero.jpg'),
+            heroTitle: 'Oil Experts, Tests & Compliance',
+            intro: 'Learn how motor oils are tested and which industry standards they need to meet.',
+            articles: [
+                {
+                    id: 'api-and-ilsac-standards',
+                    title: 'API & ILSAC Standards',
+                    text: 'What the service symbols on the bottle really mean.',
+                    image: img('standards.jpg'),
+                    intro: 'What the service symbols on the bottle really mean.',
+                    content: [
+                        'API and ILSAC certifications show that an oil has passed standardized performance tests for engine protection, fuel economy and durability.',
+                    ],
+                },
+                {
+                    id: 'how-oils-are-tested',
+                    title: 'How Motor Oils Are Tested',
+                    text: 'From the lab bench to real engine tests.',
+                    image: img('testing.jpg'),
+                    intro: 'From the lab bench to real engine tests.',
+                    content: [
+                        'Oils go through laboratory and engine-dyno tests that measure wear, deposits, oxidation and cold-start performance before reaching the shelf.',
+                    ],
+                },
+            ],
+        },
+    ],
+}
+
+export const getCategory = (categoryId) =>
+    educationData.categories.find((c) => c.id === categoryId)
+
+export const getArticle = (categoryId, articleId) => {
+    const category = getCategory(categoryId)
+    const article = category?.articles.find((a) => a.id === articleId)
+    return category && article ? { category, article } : null
+}

@@ -15,7 +15,6 @@ const Market = () => {
             <h3 className="market-title">{t("Где купить")}</h3>
 
             <div className="market-place">
-
                 <div className="market-place-content">
                     <div className={`tab-content ${activeTab === 'oil' ? 'active' : ''}`}>
                         <div className="marketplace-grid">
@@ -46,7 +45,6 @@ const Market = () => {
                         </div>
                     </div>
                 </div>
-
             </div>
 
         </div>

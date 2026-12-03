@@ -22,6 +22,7 @@ const baseQuery = async (args, api, extraOptions) => {
       dispatch(logout());
     }
   }
+
   return result;
 };
 

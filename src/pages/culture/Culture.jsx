@@ -63,6 +63,7 @@ const Culture = () => {
                   <p className="culture-box-card-info-text">Укоренившиеся взгляды и поведение</p>
                   <p className="culture-box-card-info-text">Уважение и забота</p>
                 </div>
+
                 <p className="culture-box-card-info-title">ответственность</p>
               </div>
 

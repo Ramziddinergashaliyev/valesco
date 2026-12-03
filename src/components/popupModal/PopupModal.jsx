@@ -45,7 +45,6 @@ export default function PopupModal({ delay = 10000 }) {
         <div className="pm-overlay" onClick={close}>
             <div className="pm-modal" onClick={e => e.stopPropagation()}>
                 <button className="pm-close" onClick={close}>✕</button>
-
                 {done ? (
                     <div className="pm-success">
                         <div className="pm-success__icon">✓</div>

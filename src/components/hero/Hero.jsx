@@ -28,7 +28,6 @@ import "./hero.scss"
 
 const Hero = () => {
   const { t, i18n } = useTranslation()
-  console.log(i18n?.languages?.[0]);
 
   const [activeIndex, setActiveIndex] = useState(0)
   const [windowWidth, setWindowWidth] = useState(window.innerWidth)

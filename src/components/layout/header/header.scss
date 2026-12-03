@@ -575,7 +575,6 @@
       }
     }
 
-
     &:active {
       transform: scale(0.98);
     }
@@ -598,7 +597,6 @@
     font-size: 16px;
     animation: bounceIn 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
     z-index: 1;
-
 
     @keyframes bounceIn {
       0% {

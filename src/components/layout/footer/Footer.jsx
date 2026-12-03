@@ -45,6 +45,7 @@ const Footer = () => {
   return (
     <footer className='footer'>
       <div className="footer-line"></div>
+
       <nav className="footer__nav container">
         <ul className="footer__item">
           <h3 className='footer__item-title'>{t("ПРОДУКЦИЯ")}</h3>
@@ -139,6 +140,7 @@ const Footer = () => {
           <button className='footer__form-btn'>{t("Send Now")}</button>
         </form>
       </nav>
+
     </footer>
   )
 }
