@@ -5,7 +5,7 @@ import Packing from '../../components/packing/Packing'
 import Specificat from '../../components/specificat/Specificat'
 import Characterist from '../../components/characterist/Characterist'
 import Document from '../../components/document/Document'
-import { NavLink, useParams } from 'react-router-dom'
+import { data, NavLink, useParams } from 'react-router-dom'
 import { useGetProductByIdQuery } from '../../context/api/productApi'
 import SingleLoading from '../../components/singleLoading/SingleLoading'
 import { useTranslation } from 'react-i18next'
@@ -74,6 +74,7 @@ const ImageLoader = ({ src, alt, onClick, className, isActive }) => {
 }
 
 const ProductSections = ({ byData, t }) => (
+
     <div className="single-dropdown">
         <ul className="single-dropdown-item container">
             {
