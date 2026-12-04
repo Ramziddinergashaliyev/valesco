@@ -10,7 +10,6 @@ import { useGetProductByIdQuery } from '../../context/api/productApi'
 import SingleLoading from '../../components/singleLoading/SingleLoading'
 import { useTranslation } from 'react-i18next'
 import { useGetCategoriesByIdQuery } from '../../context/api/categoryApi'
-
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { Navigation, Pagination, Autoplay } from 'swiper/modules'
 import 'swiper/css'
