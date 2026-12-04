@@ -484,11 +484,13 @@
         grid-gap: 40px;
 
         &-left {
+            // asosiy rasm qutisining umumiy balandligi (thumbnail ustuni ham shu balandlikda)
             --main-box-h: 562px;
             --thumb-gap: 12px;
+            --thumb-w: 130px;
 
             display: grid;
-            grid-template-columns: 100px 1fr;
+            grid-template-columns: var(--thumb-w) 1fr;
             grid-gap: 20px;
             align-items: start;
             margin-bottom: 30px;
@@ -530,7 +532,12 @@
             gap: var(--thumb-gap);
             overflow-y: auto;
             overflow-x: hidden;
-            scrollbar-width: thin;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
 
             // aynan 4 tasi sig'adi: 5-chisidan boshlab scroll
             .image-container {
@@ -571,6 +578,7 @@
             &-left {
                 --main-box-h: 312px;
                 --thumb-gap: 8px;
+                --thumb-w: 110px;
             }
         }
 
