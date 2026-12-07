@@ -61,6 +61,7 @@ const Education = () => {
 
                 <section className="education__intro">
                     <h2>Everything a car owner should know</h2>
+
                     <p>
                         Click through these categories for clear, trustworthy and
                         practical information.

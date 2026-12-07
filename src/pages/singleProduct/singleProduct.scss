@@ -51,7 +51,6 @@
         }
 
         &-left-bottom-imgs {
-            // asosiy rasm bilan bir xil balandlik
             height: var(--main-box-h);
             display: flex;
             flex-direction: column;
@@ -65,7 +64,6 @@
                 display: none;
             }
 
-            // aynan 4 tasi sig'adi: 5-chisidan boshlab scroll
             .image-container {
                 flex: 0 0 calc((100% - var(--thumb-gap) * 3) / 4);
                 min-height: 0;
@@ -140,7 +138,6 @@
                 --thumb-gap: 6px;
             }
 
-            // mobilda rasmlar rasm ostida gorizontal: 4 tasi sig'adi, 5-chisidan scroll
             &-left-bottom-imgs {
                 order: 2;
                 height: auto;
