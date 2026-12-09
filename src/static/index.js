@@ -1272,11 +1272,10 @@ export const newsDataEn = [
 const img = (name) => `/images/education/${name}`
 
 export const educationData = {
-    heroTitle: 'Education & Knowledge Hub',
+    heroTitle: 'Valesco Education & Knowledge Hub',
     hero: img('hero.jpg'),
     heading: 'Everything a car owner should know',
-    intro: 'Click through these categories for clear, trustworthy and practical information.',
-
+    intro: 'Click through these categories for clear, trustworthy and practical information about Valesco.',
     categories: [
         {
             id: 'know-your-oil',
@@ -1290,156 +1289,141 @@ export const educationData = {
             articles: [
                 {
                     id: '0w-motor-oil-and-viscosity-faqs',
-                    title: '0W Motor Oil and Viscosity FAQs',
-                    text: 'Learn about 0W motor oil and viscosity by reviewing these common questions that consumers have regarding both topics.',
+                    title: 'Valesco Motor Oil and Viscosity Guide',
+                    text: 'Understanding oil grades and choosing the right oil for your engine',
                     image: img('0w-faq.jpg'),
-                    intro: 'Learn about 0W motor oil and viscosity by reviewing these common questions that consumers have regarding both topics.',
                     content: [
-                        "0W motor oils are the latest viscosity within the motor oil category and are formulated to meet the demands of today's modern engines. As newer engines are built smaller and running hotter, a thinner weight oil such as 0W provides protection to critical engine parts, while also providing other benefits such as fuel economy and extreme temperature performance.",
+                        'Choosing motor oil starts with the requirements for your exact engine. Match the SAE viscosity, performance specification and any required vehicle manufacturer approval before selecting a product. This Valesco guide explains the grades in our passenger-car and light-commercial range, answers common maintenance questions and brings together all 20 products currently listed in this section of our catalogue.',
                     ],
                     sections: [
                         {
-                            title: 'Why Choose A 0W (Zero-W) Vis-Grade Motor Oil?',
+                            title: 'Understanding motor oil',
                             faqs: [
                                 {
-                                    question: 'What do the numbers mean on motor oil?',
-                                    answer: 'The numbers are the SAE viscosity grade. In 0W-20, the first number (with the W for winter) shows how the oil flows when cold, and the second shows its thickness at normal operating temperature.',
+                                    question: 'What does engine oil do?',
+                                    answer: 'Engine oil forms a lubricating film between moving components to help limit friction and wear. It also carries heat away from lubricated areas and helps manage deposits and contaminants. These functions depend on using a suitable formulation, maintaining the correct oil level and replacing the oil and filter at the recommended intervals.',
                                 },
                                 {
-                                    question: 'What is Multi-weight (or Multi-Grade) motor oil and what is the meaning of Viscosity Grade?',
-                                    answer: 'Multi-grade oil behaves like a thin oil when cold and a thicker oil when hot, so one oil protects the engine across a wide temperature range. The viscosity grade is the SAE rating that describes this behavior.',
+                                    question: 'What does viscosity mean?',
+                                    answer: 'Viscosity describes a fluid’s resistance to flow. Engine oil becomes thicker as it cools and thinner as it heats up. The correct viscosity helps the lubrication system deliver oil during starting and maintain the oil film the engine needs in operation. A thicker oil is not automatically a better choice.',
                                 },
                                 {
-                                    question: 'What is a 0W motor oil and what are the benefits?',
-                                    answer: '0W oils flow very easily at low temperatures and reach critical parts faster at cold start. This helps reduce wear, supports fuel economy and performs well in extreme cold.',
+                                    question: 'What do the numbers in 0W-20 and 5W-30 mean?',
+                                    answer: 'These are SAE viscosity grades. The number before W describes the oil’s low-temperature cranking and pumping classification; W stands for winter. A lower W grade meets requirements at lower test temperatures. The number after W identifies its viscosity grade at high temperature. For example, 0W-20 and 5W-30 have different cold-temperature classifications and different high-temperature grades. Neither number is a direct outside-temperature limit, and zero does not mean zero protection.',
                                 },
                                 {
-                                    question: "Why is Pennzoil's Natural Gas base oil optimal for development of 0W oils?",
-                                    answer: 'A very pure and consistent base oil helps low-viscosity oils stay stable under heat and stress, which is exactly what 0W formulations need.',
-                                },
-                                {
-                                    question: 'Are 0W oils suitable for use with older engines?',
-                                    answer: "Often yes, but always follow the viscosity grade in your owner's manual. If it doesn't list a 0W grade, check with the manufacturer or a technician before switching.",
-                                },
-                                {
-                                    question: 'Why are OEMs recommending the use of SAE 0W-20 and 0W-16 motor oils?',
-                                    answer: 'Modern engines are built with tighter tolerances and run hotter. Automakers choose thinner oils to improve fuel economy and meet efficiency regulations while still protecting engine parts.',
-                                },
-                                {
-                                    question: 'What are the benefits of using 0W motor oils?',
-                                    answer: 'Faster lubrication at cold start, better cold-weather performance, improved fuel economy and reliable protection for modern engines.',
+                                    question: 'How is a multigrade oil different from a monograde oil?',
+                                    answer: 'A multigrade oil, such as 5W-30, meets both a winter classification and a high-temperature viscosity grade. A monograde oil, such as SAE 30, is identified by a single grade. Multigrade oils are widely used in passenger vehicles because they cover starting and operating conditions within one formulation. Always use the type specified for your engine.',
                                 },
                             ],
                         },
-                    ],
-                },
-                {
-                    id: 'extend-oil-drain-interval',
-                    title: "Should You Extend Your Vehicle's Oil Drain Interval?",
-                    text: "Extending your vehicle's oil drain interval isn't necessarily a good thing.",
-                    image: img('know-your-oil.jpg'),
-                    intro: "Extending your vehicle's oil drain interval isn't necessarily a good thing.",
-                    content: [
-                        'Oil slowly loses its ability to protect as it collects heat, fuel, moisture and contaminants. Stretching the interval beyond what the manufacturer recommends can lead to sludge, wear and lower efficiency.',
-                        "Follow your owner's manual and consider your driving conditions: short trips, towing and extreme temperatures all call for shorter intervals.",
-                    ],
-                },
-                {
-                    id: 'api-sn-plus',
-                    title: 'What You Need To Know About API SN PLUS',
-                    text: "Learn everything you need to know about the American Petroleum Institute's (API) new motor oil specification, SN PLUS, developed for turbocharged engines.",
-                    image: img('api-sn-plus.jpg'),
-                    intro: "Learn everything you need to know about the American Petroleum Institute's (API) new motor oil specification, SN PLUS, developed for turbocharged engines.",
-                    content: [
-                        'API SN PLUS adds extra protection against low-speed pre-ignition (LSPI), a problem that can affect turbocharged direct-injection engines.',
-                    ],
-                },
-                {
-                    id: 'what-is-motor-oil',
-                    title: 'What Is Motor Oil?',
-                    text: 'Find out what modern engine oil additives are, how engine oil works, and how it provides protection over a wide temperature range.',
-                    image: img('what-is-motor-oil.jpg'),
-                    intro: 'Find out what modern engine oil additives are, how engine oil works, and how it provides protection over a wide temperature range.',
-                    content: [
-                        'Motor oil is made of a base oil and a package of additives. It lubricates moving parts, carries heat away, keeps the engine clean and protects against corrosion.',
-                    ],
-                },
-            ],
-        },
-
-        {
-            id: 'oil-change-and-maintenance',
-            crumb: 'Oil Change & Maintenance',
-            title: 'Oil Change & Maintenance (DIY & Service)',
-            text: 'Intervals, filters & maintenance tips',
-            image: img('maintenance.jpg'),
-            hero: img('maintenance-hero.jpg'),
-            heroTitle: 'Oil Change & Maintenance',
-            intro: 'Everything you need to keep your engine healthy, whether you do it yourself or visit a service center.',
-            articles: [
-                {
-                    id: 'how-often-to-change-oil',
-                    title: 'How Often Should You Change Your Oil?',
-                    text: 'Intervals depend on your engine, oil type and driving habits.',
-                    image: img('oil-change.jpg'),
-                    intro: 'Intervals depend on your engine, oil type and driving habits.',
-                    sections: [
                         {
-                            title: 'Oil change intervals',
+                            title: 'Understanding 0W oils',
                             faqs: [
                                 {
-                                    question: 'How do I know when my oil needs changing?',
-                                    answer: "Check your owner's manual and your car's oil life monitor, if it has one. Dark, gritty oil or a low oil level are also signs it's time.",
+                                    question: 'Is 0W-20 only for winter?',
+                                    answer: 'No. The 0W rating describes low-temperature performance, while the 20 rating describes the high-temperature viscosity grade. An engine designed for 0W-20 may use it throughout the year when the manufacturer specifies it. Summer heat alone is not a reason to move to a heavier grade.',
                                 },
                                 {
-                                    question: 'Does driving style change the interval?',
-                                    answer: 'Yes. Short trips, heavy traffic, towing and extreme heat or cold are considered severe service and call for more frequent changes.',
+                                    question: 'Is 0W-20 too thin to protect an engine?',
+                                    answer: 'Protection depends on matching the oil to the engine. A 0W-20 oil that meets the required performance specifications can provide the intended lubrication in an engine designed for that grade. It is not a universal choice for engines that require a different viscosity.',
+                                },
+                                {
+                                    question: 'Can I replace 5W-30 with 0W-20?',
+                                    answer: 'Use 0W-20 in place of 5W-30 only if your vehicle manufacturer explicitly permits it for your engine and operating conditions. The change affects the high-temperature viscosity grade as well as the winter rating. Selecting a lower W number does not, by itself, establish compatibility.',
+                                },
+                                {
+                                    question: 'Can I use 0W-20 instead of 5W-20?',
+                                    answer: 'Although both have a high-temperature grade of 20, they have different low-temperature classifications. Some manufacturers allow this substitution; others specify a particular grade or approval. Check the manual’s permitted alternatives and the complete product specification.',
+                                },
+                                {
+                                    question: 'Should an older engine use thicker oil?',
+                                    answer: 'Age or mileage alone does not determine the correct viscosity. Start with the manufacturer’s recommendation and consider any documented guidance for the engine’s condition. If oil consumption increases or a leak appears, have the cause checked. Changing to a heavier oil without an approved recommendation can leave the underlying problem unresolved. When comparing oils, read the full specification as well as the viscosity. Two products with the same SAE grade can have different performance characteristics and vehicle applications.',
                                 },
                             ],
                         },
-                    ],
-                },
-                {
-                    id: 'choosing-an-oil-filter',
-                    title: 'Choosing an Oil Filter',
-                    text: 'Filters, fitment and maintenance tips.',
-                    image: img('oil-filter.jpg'),
-                    intro: 'A good filter keeps contaminants out of your engine between oil changes.',
-                    content: [
-                        "Always choose a filter that matches your vehicle's specifications and replace it with every oil change.",
-                    ],
-                },
-            ],
-        },
-
-        {
-            id: 'oil-experts-tests-and-compliance',
-            crumb: 'Experts & Compliance',
-            title: 'Oil Experts, Tests & Compliance',
-            text: 'Industry standards and expert insights',
-            image: img('experts.jpg'),
-            hero: img('experts-hero.jpg'),
-            heroTitle: 'Oil Experts, Tests & Compliance',
-            intro: 'Learn how motor oils are tested and which industry standards they need to meet.',
-            articles: [
-                {
-                    id: 'api-and-ilsac-standards',
-                    title: 'API & ILSAC Standards',
-                    text: 'What the service symbols on the bottle really mean.',
-                    image: img('standards.jpg'),
-                    intro: 'What the service symbols on the bottle really mean.',
-                    content: [
-                        'API and ILSAC certifications show that an oil has passed standardized performance tests for engine protection, fuel economy and durability.',
-                    ],
-                },
-                {
-                    id: 'how-oils-are-tested',
-                    title: 'How Motor Oils Are Tested',
-                    text: 'From the lab bench to real engine tests.',
-                    image: img('testing.jpg'),
-                    intro: 'From the lab bench to real engine tests.',
-                    content: [
-                        'Oils go through laboratory and engine-dyno tests that measure wear, deposits, oxidation and cold-start performance before reaching the shelf.',
+                        {
+                            title: 'Comparing the viscosity grades in our range',
+                            faqs: [
+                                {
+                                    question: 'How do 0W-20, 0W-30 and 0W-40 differ?',
+                                    answer: 'All three meet the 0W low-temperature classification, but their high-temperature viscosity grades differ. Valesco lists products in each of these grades. Choose the grade specified for your engine; a shared 0W rating does not make them interchangeable.',
+                                },
+                                {
+                                    question: 'What is the difference between 5W-30 and 5W-40?',
+                                    answer: 'Both meet the 5W winter classification. The 40 grade has a higher high-temperature viscosity range than the 30 grade. Your engine may require one grade or permit alternatives under stated conditions. Compare the complete specification as well as the SAE numbers, rather than selecting a heavier grade solely because the weather is hot.',
+                                },
+                                {
+                                    question: 'How should I choose between 10W-30 and 10W-40?',
+                                    answer: 'Start with the grades your vehicle manufacturer permits. Both have a 10W winter classification, while the second number identifies a different high-temperature grade. The Valesco range includes SP-TEC GP5000 10W-30 API SP and several 10W-40 products with different performance designations. The product name and full specification both matter.',
+                                },
+                                {
+                                    question: 'When are 15W-40, 15W-50 and 20W-50 appropriate?',
+                                    answer: 'These grades are options for engines whose manufacturers specify or permit them. They have higher winter classifications than 0W or 5W oils, and their cold-start requirements differ. Vehicle age, high mileage or warm weather alone does not establish suitability. Check the permitted viscosity and performance category before choosing one.',
+                                },
+                                {
+                                    question: 'Are products with the same viscosity equivalent?',
+                                    answer: 'A matching SAE grade does not establish equivalent performance. For example, Valesco lists MAXIMA GP3000 20W-50 API SP, MAXIMA G3000 20W-50 API SG/CD and DRIVE GL3000 20W-50 API SL/CF. These entries share a viscosity grade but list different service categories. Confirm the exact product designation required for the application.',
+                                },
+                            ],
+                        },
+                        {
+                            title: 'Choosing and maintaining your oil',
+                            faqs: [
+                                {
+                                    question: 'What is the difference between viscosity and API performance?',
+                                    answer: 'SAE viscosity describes how oil behaves in viscosity tests. An API service category, such as SP or SN, identifies a set of engine-oil performance requirements. These are different parts of the selection process. Match the required viscosity, performance category and any additional manufacturer specification. An API category printed in a product description should not be treated as proof of a vehicle manufacturer’s formal approval. Where an approval is required, verify it in current product documentation. ILSAC standards, such as GF-5, describe another set of passenger-car gasoline-engine oil requirements. Keep API categories and ILSAC standards distinct when reading a label. An older designation is not a substitute for a newer requirement; use the manufacturer’s specified performance level or an explicitly suitable alternative.',
+                                },
+                                {
+                                    question: 'Are all synthetic oils interchangeable?',
+                                    answer: 'No. Fully synthetic describes the formulation type; it does not establish that the oil meets every engine requirement. Different synthetic oils can have different viscosities, additive systems and specifications. Select the oil by the requirements for your exact engine, including any requirements associated with its exhaust aftertreatment system.',
+                                },
+                                {
+                                    question: 'Can I mix oils or use a different grade for topping up?',
+                                    answer: 'For routine topping up, use the same product where possible, or an oil that meets the vehicle’s specified viscosity and performance requirements. Mixing grades does not create a predictable, certified intermediate grade. If the specified oil is unavailable, follow the manufacturer’s emergency topping-up instructions rather than choosing an alternative by guesswork. Check the level using the procedure in your manual, add small amounts and recheck. Keep the level within the indicated range; overfilling can also cause problems.',
+                                },
+                                {
+                                    question: 'Does low mileage mean I can delay an oil change?',
+                                    answer: 'Low mileage does not automatically remove the need for an oil change. Follow the manufacturer’s time and distance limits or oil-life monitoring instructions. Short journeys and other demanding operating conditions may require a different maintenance schedule. Choosing synthetic oil alone does not authorise a longer interval.',
+                                },
+                                {
+                                    question: 'What should I do if an oil warning light comes on?',
+                                    answer: 'If the oil-pressure warning remains on with the engine running, stop safely and switch off the engine. Follow the vehicle handbook’s instructions before restarting. Low pressure can have several causes, and adding oil will not resolve every fault. Distinguish an oil-pressure warning from a routine service reminder or oil-level message; each requires a different response. Keep a record of the product used, the date, mileage and filter replacement. This makes the next service easier to plan and helps a workshop assess changes in oil consumption or engine behaviour.',
+                                },
+                            ],
+                        },
+                        {
+                            title: 'Choosing a Valesco motor oil',
+                            table: {
+                                intro: 'Our passenger-car and light-commercial motor oil section currently lists 20 products across 10 SAE viscosity grades. The table below includes every product in that section, with its published product name, viscosity and headline performance designation. Packaging sizes are not counted as separate products. Dedicated diesel oils and other lubricant categories fall outside this table',
+                                linkLabel: 'View the Valesco catalogue',
+                                linkTo: 'https://backend.valescooil.com/uploads/files/1791357830848-73451935.pdf',
+                                columns: ['Valesco product line', 'SAE grade', 'Headline designation listed'],
+                                rows: [
+                                    ['SP-TEC GP7000', '5W-30', 'API SP'],
+                                    ['SP-TEC GP5000', '10W-30', 'API SP'],
+                                    ['MAXIMA GP3000', '20W-50', 'API SP'],
+                                    ['EUROTEC GX7000', '0W-20', 'API SN/CF'],
+                                    ['EUROTEC GX7000', '5W-30', 'API SN/CF'],
+                                    ['EUROTEC GX7000', '5W-40', 'API SN/CF'],
+                                    ['DRIVE GL5000', '10W-40', 'API SL/CF'],
+                                    ['EVOLUTION G3000', '15W-40', 'API SG/CD'],
+                                    ['MAXIMA G3000', '20W-50', 'API SG/CD'],
+                                    ['EUROTEC GTX7000', '0W-20', 'API SN / ILSAC GF-5'],
+                                    ['EUROTEC GX5000', '10W-40', 'API SN/CF'],
+                                    ['DRIVE GL3000', '20W-50', 'API SL/CF'],
+                                    ['DRIVE GL3000', '15W-40', 'API SL/CF'],
+                                    ['X-TREME GJ3000', '15W-50', 'API SJ/CF'],
+                                    ['EUROTEC GX7000', '0W-30', 'API SN/CF'],
+                                    ['EUROTEC GTX7000', '0W-30', 'API SN'],
+                                    ['SP-TEC GP7000', '0W-30', 'API SP'],
+                                    ['EUROTEC GTX7000', '0W-40', 'API SN'],
+                                    ['SP-TEC GP7000', '0W-40', 'API SP'],
+                                    ['X-TREME GJ5000', '10W-40', 'API SJ/CF'],
+                                ],
+                                note: 'Use this table to compare catalogue entries, then check the current label and technical data sheet against your handbook. Products sharing a viscosity may have different performance specifications. An API category or an ILSAC standard alone does not establish a vehicle manufacturer’s formal approval. Some entries retain older performance designations.API identifies SG and the diesel categories CF and CD as obsolete.Those listings should not be read as a recommendation for a modern engine.Check API category guidance alongside the vehicle’s current requirements, especially where an exhaust particulate filter is fitted.',
+                            },
+                        }
                     ],
                 },
             ],
@@ -1455,3 +1439,144 @@ export const getArticle = (categoryId, articleId) => {
     const article = category?.articles.find((a) => a.id === articleId)
     return category && article ? { category, article } : null
 }
+
+// const img = (name) => `/images/education/${name}`
+
+// export const educationData = {
+//     heroTitle: 'Valesco Education & Knowledge Hub',
+//     hero: img('hero.jpg'),
+//     heading: 'Everything a car owner should know',
+//     intro: 'Click through these categories for clear, trustworthy and practical information about Valesco.',
+//     categories: [
+//         {
+//             id: 'know-your-oil',
+//             crumb: 'Know Your Oil',
+//             title: "Motor Oil FAQ's & Viscosity Guide",
+//             text: "FAQ's, viscosities & engine oil guide",
+//             image: img('faq.jpg'),
+//             hero: img('faq-hero.jpg'),
+//             heroTitle: 'Know Your Oil with Our Engine Oil Guide',
+//             intro: 'Read our engine oil guide and get facts on motor oil. Our information will help you get to know your car better and keep it performing at its best.',
+//             articles: [
+//                 {
+//                     id: '0w-motor-oil-and-viscosity-faqs',
+//                     title: 'Valesco Motor Oil and Viscosity Guide',
+//                     text: 'Understanding oil grades and choosing the right oil for your engine',
+//                     image: img('0w-faq.jpg'),
+//                     intro: 'Understanding oil grades and choosing the right oil for your engine',
+//                     content: [
+//                         "Choosing motor oil starts with the requirements for your exact engine. Match the SAE viscosity, performance specification and any required vehicle manufacturer approval before selecting a product. This Valesco guide explains the grades in our passenger-car and light-commercial range, answers common maintenance questions and brings together all 20 products currently listed in this section of our catalogue.",
+//                     ],
+//                     sections: [
+//                         {
+//                             title: 'Understanding motor oil',
+//                             faqs: [
+//                                 {
+//                                     question: 'What does engine oil do?',
+//                                     answer: 'Engine oil forms a lubricating film between moving components to help limit friction and wear. It also carries heat away from lubricated areas and helps manage deposits and contaminants. These functions depend on using a suitable formulation, maintaining the correct oil level and replacing the oil and filter at the recommended intervals.',
+//                                 },
+//                                 {
+//                                     question: 'What does viscosity mean?',
+//                                     answer: 'Viscosity describes a fluid’s resistance to flow. Engine oil becomes thicker as it cools and thinner as it heats up. The correct viscosity helps the lubrication system deliver oil during starting and maintain the oil film the engine needs in operation. A thicker oil is not automatically a better choice.',
+//                                 },
+//                                 {
+//                                     question: 'What do the numbers in 0W-20 and 5W-30 mean?',
+//                                     answer: 'These are SAE viscosity grades. The number before W describes the oil’s low-temperature cranking and pumping classification; W stands for winter. A lower W grade meets requirements at lower test temperatures. The number after W identifies its viscosity grade at high temperature. For example, 0W-20 and 5W-30 have different cold-temperature classifications and different high-temperature grades. Neither number is a direct outside-temperature limit, and zero does not mean zero protection.',
+//                                 },
+//                                 {
+//                                     question: "How is a multigrade oil different from a monograde oil?",
+//                                     answer: 'A multigrade oil, such as 5W-30, meets both a winter classification and a high-temperature viscosity grade. A monograde oil, such as SAE 30, is identified by a single grade. Multigrade oils are widely used in passenger vehicles because they cover starting and operating conditions within one formulation. Always use the type specified for your engine.',
+//                                 }
+//                             ],
+//                         },
+//                         {
+//                             title: 'Understanding 0W oils',
+//                             faqs: [
+//                                 {
+//                                     question: 'Is 0W-20 only for winter?',
+//                                     answer: 'No. The 0W rating describes low-temperature performance, while the 20 rating describes the high-temperature viscosity grade. An engine designed for 0W-20 may use it throughout the year when the manufacturer specifies it. Summer heat alone is not a reason to move to a heavier grade.',
+//                                 },
+//                                 {
+//                                     question: 'Is 0W-20 too thin to protect an engine?',
+//                                     answer: 'Protection depends on matching the oil to the engine. A 0W-20 oil that meets the required performance specifications can provide the intended lubrication in an engine designed for that grade. It is not a universal choice for engines that require a different viscosity.',
+//                                 },
+//                                 {
+//                                     question: 'Can I replace 5W-30 with 0W-20?',
+//                                     answer: 'Use 0W-20 in place of 5W-30 only if your vehicle manufacturer explicitly permits it for your engine and operating conditions. The change affects the high-temperature viscosity grade as well as the winter rating. Selecting a lower W number does not, by itself, establish compatibility.',
+//                                 },
+//                                 {
+//                                     question: "Can I use 0W-20 instead of 5W-20?",
+//                                     answer: 'Although both have a high-temperature grade of 20, they have different low-temperature classifications. Some manufacturers allow this substitution; others specify a particular grade or approval. Check the manual’s permitted alternatives and the complete product specification. The end of the warranty period does not change the engine’s lubrication requirements.',
+//                                 },
+//                                 {
+//                                     question: "Should an older engine use thicker oil?",
+//                                     answer: 'Age or mileage alone does not determine the correct viscosity. Start with the manufacturer’s recommendation and consider any documented guidance for the engine’s condition. If oil consumption increases or a leak appears, have the cause checked. Changing to a heavier oil without an approved recommendation can leave the underlying problem unresolved. When comparing oils, read the full specification as well as the viscosity. Two products with the same SAE grade can have different performance characteristics and vehicle applications.',
+//                                 }
+//                             ],
+//                         },
+//                         {
+//                             title: 'Comparing the viscosity grades in our range',
+//                             faqs: [
+//                                 {
+//                                     question: 'How do 0W-20, 0W-30 and 0W-40 differ?',
+//                                     answer: 'All three meet the 0W low-temperature classification, but their high-temperature viscosity grades differ. Valesco lists products in each of these grades. Choose the grade specified for your engine; a shared 0W rating does not make them interchangeable.',
+//                                 },
+//                                 {
+//                                     question: 'What is the difference between 5W-30 and 5W-40?',
+//                                     answer: 'Both meet the 5W winter classification. The 40 grade has a higher high-temperature viscosity range than the 30 grade. Your engine may require one grade or permit alternatives under stated conditions. Compare the complete specification as well as the SAE numbers, rather than selecting a heavier grade solely because the weather is hot.',
+//                                 },
+//                                 {
+//                                     question: 'How should I choose between 10W-30 and 10W-40?',
+//                                     answer: 'Start with the grades your vehicle manufacturer permits. Both have a 10W winter classification, while the second number identifies a different high-temperature grade. The Valesco range includes SP-TEC GP5000 10W-30 API SP and several 10W-40 products with different performance designations. The product name and full specification both matter.',
+//                                 },
+//                                 {
+//                                     question: "When are 15W-40, 15W-50 and 20W-50 appropriate?",
+//                                     answer: 'These grades are options for engines whose manufacturers specify or permit them. They have higher winter classifications than 0W or 5W oils, and their cold-start requirements differ. Vehicle age, high mileage or warm weather alone does not establish suitability. Check the permitted viscosity and performance category before choosing one.',
+//                                 },
+//                                 {
+//                                     question: "Are products with the same viscosity equivalent?",
+//                                     answer: 'A matching SAE grade does not establish equivalent performance. For example, Valesco lists MAXIMA GP3000 20W-50 API SP, MAXIMA G3000 20W-50 API SG/CD and DRIVE GL3000 20W-50 API SL/CF. These entries share a viscosity grade but list different service categories. Confirm the exact product designation required for the application.',
+//                                 }
+//                             ],
+//                         },
+//                         {
+//                             title: 'Choosing and maintaining your oil',
+//                             faqs: [
+//                                 {
+//                                     question: 'What is the difference between viscosity and API performance?',
+//                                     answer: 'SAE viscosity describes how oil behaves in viscosity tests. An API service category, such as SP or SN, identifies a set of engine-oil performance requirements. These are different parts of the selection process. Match the required viscosity, performance category and any additional manufacturer specification. An API category printed in a product description should not be treated as proof of a vehicle manufacturer’s formal approval. Where an approval is required, verify it in current product documentation. ILSAC standards, such as GF-5, describe another set of passenger-car gasoline-engine oil requirements. Keep API categories and ILSAC standards distinct when reading a label. An older designation is not a substitute for a newer requirement; use the manufacturer’s specified performance level or an explicitly suitable alternative.',
+//                                 },
+//                                 {
+//                                     question: 'Are all synthetic oils interchangeable?',
+//                                     answer: 'No. Fully synthetic describes the formulation type; it does not establish that the oil meets every engine requirement. Different synthetic oils can have different viscosities, additive systems and specifications. Select the oil by the requirements for your exact engine, including any requirements associated with its exhaust aftertreatment system.',
+//                                 },
+//                                 {
+//                                     question: 'Can I mix oils or use a different grade for topping up?',
+//                                     answer: 'For routine topping up, use the same product where possible, or an oil that meets the vehicle’s specified viscosity and performance requirements. Mixing grades does not create a predictable, certified intermediate grade. If the specified oil is unavailable, follow the manufacturer’s emergency topping-up instructions rather than choosing an alternative by guesswork.Check the level using the procedure in your manual, add small amounts and recheck. Keep the level within the indicated range; overfilling can also cause problems.',
+//                                 },
+//                                 {
+//                                     question: "Does low mileage mean I can delay an oil change?",
+//                                     answer: 'Low mileage does not automatically remove the need for an oil change. Follow the manufacturer’s time and distance limits or oil-life monitoring instructions. Short journeys and other demanding operating conditions may require a different maintenance schedule. Choosing synthetic oil alone does not authorise a longer interval.',
+//                                 },
+//                                 {
+//                                     question: "What should I do if an oil warning light comes on?",
+//                                     answer: 'If the oil-pressure warning remains on with the engine running, stop safely and switch off the engine. Follow the vehicle handbook’s instructions before restarting. Low pressure can have several causes, and adding oil will not resolve every fault. Distinguish an oil-pressure warning from a routine service reminder or oil-level message; each requires a different response. Keep a record of the product used, the date, mileage and filter replacement. This makes the next service easier to plan and helps a workshop assess changes in oil consumption or engine behaviour.',
+//                                 }
+//                             ],
+//                         },
+//                     ],
+//                 },
+
+//             ],
+//         }
+//     ],
+// }
+
+// export const getCategory = (categoryId) =>
+//     educationData.categories.find((c) => c.id === categoryId)
+
+// export const getArticle = (categoryId, articleId) => {
+//     const category = getCategory(categoryId)
+//     const article = category?.articles.find((a) => a.id === articleId)
+//     return category && article ? { category, article } : null
+// }
