@@ -50,7 +50,7 @@ const EducationHub = () => {
                 </section>
 
                 <section className="edu-grid" style={{ '--cols': 3 }}>
-                    {categories.map((category, index) => (
+                    {categories?.map((category, index) => (
                         <Link
                             key={category.id}
                             to={`/education/${category.id}`}
