@@ -55,6 +55,7 @@ const Contact = () => {
       <div className="contact-form container">
 
         <div className="contact-form-left">
+
           <div className="contact-form-left-info">
             <h3 className="contact-form-left-info-title">{t("Details")}</h3>
             <p className="contact-form-left-info-text">{t("questions")}</p>

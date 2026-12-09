@@ -25,25 +25,19 @@ const EducationHub = () => {
 
     return (
         <main className="edu-shell">
+            <section className="edu-hero">
+                <img
+                    className="edu-hero__img"
+                    src={hero}
+                    alt=""
+                    onError={(e) => (e.currentTarget.style.display = 'none')}
+                />
+                <div className="edu-hero__title">
+                    <h1>{heroTitle}</h1>
+                </div>
+            </section>
+
             <div className="container">
-                <nav className="edu-breadcrumb" aria-label="Breadcrumb">
-                    <Link to="/">Home</Link>
-                    <span className="edu-breadcrumb__sep" aria-hidden="true">›</span>
-                    <span aria-current="page">Education</span>
-                </nav>
-
-                <section className="edu-hero">
-                    <img
-                        className="edu-hero__img"
-                        src={hero}
-                        alt=""
-                        onError={(e) => (e.currentTarget.style.display = 'none')}
-                    />
-                    <div className="edu-hero__title">
-                        <h1>{heroTitle}</h1>
-                    </div>
-                </section>
-
                 <section className="edu-hub__intro">
                     <h2>{heading}</h2>
                     <p>{intro}</p>
