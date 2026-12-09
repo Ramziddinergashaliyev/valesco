@@ -1,11 +1,124 @@
+// @use '../../styles/base' as *;
+
+// @include edu-shell;
+// @include edu-breadcrumb;
+// @include edu-hero;
+// @include edu-grid;
+// @include edu-card;
+
+// .edu-hub__intro {
+//     margin: 56px 0 36px;
+//     max-width: 700px;
+//     animation: fadeUp 0.7s 0.45s $ease both;
+
+//     h2 {
+//         margin: 0 0 12px;
+//         font-size: clamp(24px, 2.6vw, 34px);
+//         font-weight: 800;
+//         line-height: 1.2;
+//     }
+
+//     p {
+//         margin: 0;
+//         font-size: 17px;
+//         line-height: 1.6;
+//         color: $muted;
+//     }
+
+//     @include mobile {
+//         margin: 36px 0 26px;
+//     }
+// }
+
 @use '../../styles/base' as *;
 
 @include edu-shell;
 @include edu-breadcrumb;
-@include edu-hero;
+// @include edu-hero;   // <-- olib tashlandi, hero stillari pastda to'liq yozilgan
 @include edu-grid;
 @include edu-card;
 
+/* ================= HERO ================= */
+.edu-hero {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: clamp(240px, 26vw, 380px);
+    background: #fcf0f0;
+    overflow: hidden;
+
+    &__img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 0;
+    }
+
+    // .container (max-width + margin: auto) — h2 bilan bir xil chiziq
+    &__inner {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+    }
+
+    // Oq "tab"
+    &__tab {
+        position: relative;
+        display: inline-block;
+        max-width: 100%;
+        padding: 36px 64px 0 0;
+        background: #fff;
+        border-top-right-radius: 48px;
+        animation: fadeUp 0.7s 0.2s $ease both;
+
+        // Oq fonni chap tomonga ekran chetigacha cho'zish
+        &::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 100%;
+            width: 100vw;
+            background: #fff;
+        }
+
+        h1 {
+            position: relative;
+            display: inline-block;
+            margin: 0;
+            padding-bottom: 18px;
+            font-size: clamp(28px, 3.6vw, 52px);
+            font-weight: 800;
+            line-height: 1.15;
+            color: #1a1a1a;
+
+            // qizil chiziq
+            &::after {
+                content: '';
+                position: absolute;
+                left: 0;
+                bottom: 0;
+                width: 64px;
+                height: 5px;
+                border-radius: 4px;
+                background: #d32f2f;
+            }
+        }
+
+        @include mobile {
+            padding: 24px 28px 0 0;
+            border-top-right-radius: 28px;
+        }
+    }
+
+    @include mobile {
+        min-height: 200px;
+    }
+}
+
+/* ================= INTRO ================= */
 .edu-hub__intro {
     margin: 56px 0 36px;
     max-width: 700px;

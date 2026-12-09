@@ -137,14 +137,14 @@ $ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 @mixin edu-hero {
     .edu-hero {
         position: relative;
-        height: 500px;
+        height: 400px;
         overflow: hidden;
         background: $primary-soft;
         border: 1px solid #aaa4;
         margin-top: 94px;
 
         @media (max-width: 1520px) {
-            height: 400px;
+            height: 300px;
         }
 
         @include tablet {
