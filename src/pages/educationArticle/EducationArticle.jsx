@@ -20,15 +20,52 @@ const Separator = () => (
     <span className="edu-breadcrumb__sep" aria-hidden="true">›</span>
 )
 
+const isExternal = (url) => /^https?:\/\//i.test(url)
+
+const TableCell = ({ cell }) => {
+    if (cell && typeof cell === 'object' && cell.to) {
+        if (isExternal(cell.to)) {
+            return (
+                <a
+                    className="edu-table__link"
+                    href={cell.to}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    {cell.text}
+                </a>
+            )
+        }
+
+        return (
+            <Link className="edu-table__link" to={cell.to}>
+                {cell.text}
+            </Link>
+        )
+    }
+
+    return cell
+}
+
 const CatalogueTable = ({ table }) => (
     <div className="edu-table-block">
         <p className="edu-article__text">
             {table.intro}{' '}
-            {table.linkTo && (
-                <Link className="edu-article__link" to={table.linkTo}>
-                    {table.linkLabel}
-                </Link>
-            )}
+            {table.linkTo &&
+                (isExternal(table.linkTo) ? (
+                    <a
+                        className="edu-article__link"
+                        href={table.linkTo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        {table.linkLabel}
+                    </a>
+                ) : (
+                    <Link className="edu-article__link" to={table.linkTo}>
+                        {table.linkLabel}
+                    </Link>
+                ))}
         </p>
 
         <div className="edu-table-wrap">
@@ -40,11 +77,14 @@ const CatalogueTable = ({ table }) => (
                         ))}
                     </tr>
                 </thead>
+
                 <tbody>
                     {table.rows.map((row, ri) => (
                         <tr key={ri}>
                             {row.map((cell, ci) => (
-                                <td key={ci} data-label={table.columns[ci]}>{cell}</td>
+                                <td key={ci} data-label={table.columns[ci]}>
+                                    <TableCell cell={cell} />
+                                </td>
                             ))}
                         </tr>
                     ))}

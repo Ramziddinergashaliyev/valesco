@@ -180,6 +180,7 @@ const Distrbut = () => {
 
               <div className='distrbut__item-body'>
                 <p className='distrbut__company-name'>{d.distributor}</p>
+
                 <div className='distrbut__card'>
                   <div className='distrbut__card-row'>
                     <MapPinIcon />
@@ -188,11 +189,13 @@ const Distrbut = () => {
 
                   <div className='distrbut__card-row'>
                     <PhoneIcon />
+
                     <div className='distrbut__phones'>
                       {d.number.map((el, i) => (
                         <span key={i}>{el}</span>
                       ))}
                     </div>
+
                   </div>
                 </div>
               </div>

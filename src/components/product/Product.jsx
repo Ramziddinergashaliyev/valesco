@@ -195,9 +195,27 @@ const Product = ({ data, loading, title }) => {
         })
     }
 
+    const isCarOrDieselCategory =
+        title === "Моторные масла для легковой и легкой коммерческой техники" ||
+        title === "Motor oils for passenger cars and light commercial vehicles" ||
+        title === "Моторные масла для дизельных двигателей" ||
+        title === "Motor oils for diesel engines"
+
+    const isHydraulicCategory =
+        title === "Гидравлические масла" || title === "Hydraulic oils"
+
     const getMainImage = (el) => {
         const images = el?.image || []
-        return images.length === 4 || images.length === 5 ? images[1] : images[0]
+
+        if (isCarOrDieselCategory) {
+            return images.length >= 4 ? images[1] : images[0]
+        }
+
+        if (isHydraulicCategory) {
+            return images[0]
+        }
+
+        return images.length > 1 ? images[1] : images[0]
     }
 
     const displayData = filteredData
@@ -438,27 +456,14 @@ const Product = ({ data, loading, title }) => {
                                         {
                                             displayData?.map((el, index) => (
                                                 <div key={el?.id} className="product-card animate-card" style={{ '--delay': `${index * 0.1}s` }}>
-                                                    {
-                                                        title === "Моторные масла для дизельных двигателей" || title === "Motor oils for diesel engines" || title === "Гидравлические масла" || title === "Hydraulic oils"
-                                                            ?
-                                                            <div className="product-card-img">
-                                                                <ImageWithLoading
-                                                                    src={el?.image?.[0]}
-                                                                    alt="product-img"
-                                                                    className="product-card-img-link"
-                                                                    linkTo={`/singleProduct/${el?.id}`}
-                                                                />
-                                                            </div>
-                                                            :
-                                                            <div className="product-card-img">
-                                                                <ImageWithLoading
-                                                                    src={getMainImage(el)}
-                                                                    alt="product-img"
-                                                                    className="product-card-img-link"
-                                                                    linkTo={`/singleProduct/${el?.id}`}
-                                                                />
-                                                            </div>
-                                                    }
+                                                    <div className="product-card-img">
+                                                        <ImageWithLoading
+                                                            src={getMainImage(el)}
+                                                            alt="product-img"
+                                                            className="product-card-img-link"
+                                                            linkTo={`/singleProduct/${el?.id}`}
+                                                        />
+                                                    </div>
 
                                                     <div className="product-card-info">
                                                         <h2 className="product-card-info-title">{el?.title}</h2>
@@ -486,28 +491,14 @@ const Product = ({ data, loading, title }) => {
                                             displayData?.map((el, index) => (
                                                 <div key={el?.id} className="product-box animate-box" style={{ '--delay': `${index * 0.1}s` }}>
                                                     <div className="product-box-left">
-                                                        {
-                                                            title === "Моторные масла для дизельных двигателей" || title === "Motor oils for diesel engines" || title === "Гидравлические масла" || title === "Hydraulic oils"
-                                                                ?
-                                                                <div className="product-card-img">
-                                                                    <ImageWithLoading
-                                                                        src={el?.image?.[0]}
-                                                                        alt="product-img"
-                                                                        className="product-card-img-link"
-                                                                        linkTo={`/singleProduct/${el?.id}`}
-                                                                    />
-                                                                </div>
-                                                                :
-                                                                <div className="product-card-img">
-                                                                    <ImageWithLoading
-                                                                        src={getMainImage(el)}
-                                                                        alt="product-img"
-                                                                        className="product-card-img-link"
-                                                                        linkTo={`/singleProduct/${el?.id}`}
-                                                                    />
-                                                                </div>
-
-                                                        }
+                                                        <div className="product-card-img">
+                                                            <ImageWithLoading
+                                                                src={getMainImage(el)}
+                                                                alt="product-img"
+                                                                className="product-card-img-link"
+                                                                linkTo={`/singleProduct/${el?.id}`}
+                                                            />
+                                                        </div>
                                                         <div className="product-box-left-info">
                                                             <h2 className="product-box-left-info-title">{el?.title}</h2>
                                                         </div>

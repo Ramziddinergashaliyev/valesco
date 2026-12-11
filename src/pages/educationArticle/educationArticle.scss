@@ -187,6 +187,41 @@
             background: $primary-soft;
         }
     }
+
+    &__link {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-weight: 600;
+        color: $text;
+        text-decoration: underline;
+        text-decoration-color: rgba($primary, 0.35);
+        text-underline-offset: 3px;
+        transition: color 0.2s ease, text-decoration-color 0.2s ease;
+
+        &::after {
+            content: '→';
+            opacity: 0;
+            transform: translateX(-4px);
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+
+        &:hover {
+            color: $primary;
+            text-decoration-color: $primary;
+
+            &::after {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        &:focus-visible {
+            outline: 2px solid $primary;
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+    }
 }
 
 .edu-faq {

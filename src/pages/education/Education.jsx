@@ -79,6 +79,7 @@ const Education = () => {
                             <div className="card__media">
                                 <img src={item.image} alt="" loading="lazy" />
                             </div>
+
                             <div className="card__body">
                                 <h3 className="card__title">{item.title}</h3>
                                 <p className="card__text">{item.text}</p>

@@ -2,7 +2,6 @@ import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ARTICLES_API_BASE } from '../../config/api';
 import { useTranslation } from 'react-i18next';
-
 import './blog.scss';
 
 const OilDropIcon = () => (
