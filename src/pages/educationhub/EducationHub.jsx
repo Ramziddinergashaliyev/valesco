@@ -1,7 +1,8 @@
 import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import './educationHub.scss'
-import { educationData } from '../../static'
+import { educationData, educationDataEN } from '../../static'
+import { useTranslation } from 'react-i18next'
 
 const ArrowIcon = () => (
     <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
@@ -17,7 +18,10 @@ const ArrowIcon = () => (
 )
 
 const EducationHub = () => {
-    const { hero, heroTitle, heading, intro, categories } = educationData
+    const { t, i18n } = useTranslation()
+    const educationBox = i18n?.language === "ru" ? educationData : educationDataEN
+
+    const { hero, heroTitle, heading, intro, categories } = educationBox
 
     useEffect(() => {
         window.scrollTo({ top: 0 })

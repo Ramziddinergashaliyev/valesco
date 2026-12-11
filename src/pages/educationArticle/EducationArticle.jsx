@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import './educationArticle.scss'
-import { getArticle } from '../../static'
+import { getArticle, getArticleEN } from '../../static'
+import { useTranslation } from 'react-i18next'
 
 const ChevronIcon = () => (
     <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
@@ -97,8 +98,10 @@ const CatalogueTable = ({ table }) => (
 )
 
 const EducationArticle = () => {
+    const { t, i18n } = useTranslation()
+    const articleBox = i18n?.language === "ru" ? getArticle : getArticleEN
     const { categoryId, articleId } = useParams()
-    const found = getArticle(categoryId, articleId)
+    const found = articleBox(categoryId, articleId)
     const [openKey, setOpenKey] = useState(null)
 
     useEffect(() => {
