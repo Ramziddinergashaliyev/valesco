@@ -1447,7 +1447,7 @@ export const educationDataEN = {
 }
 
 export const educationData = {
-    heroTitle: 'Образовательный центр и база знаний Valesco',
+    heroTitle: 'Познавательный центр и база знаний Valesco',
     hero: eduOne,
     heading: 'Всё, что должен знать владелец автомобиля',
     intro: 'Выберите категорию, чтобы получить понятную, надёжную и практичную информацию о Valesco.',
