@@ -145,6 +145,12 @@ import uzbThree from "../assets/uzb/three.webp"
 import uzbFour from "../assets/uzb/four.webp"
 import uzbFife from "../assets/uzb/fife.webp"
 
+//Education
+import eduOne from "../assets/education/one.webp"
+import eduTwo from "../assets/education/two.webp"
+import eduThree from "../assets/education/three.webp"
+import eduFour from "../assets/education/four.webp"
+
 export const CATEGORY = [
     {
         id: 1,
@@ -1269,31 +1275,27 @@ export const newsDataEn = [
     },
 ]
 
-
-const img = (name) => `/images/education/${name}`
-
-// Shared product rows (names, grades and specs are the same in every language)
 const products = [
-    ['SP-TEC GP7000', '5W-30', 'API SP', '/singleProduct/150'],
-    ['SP-TEC GP5000', '10W-30', 'API SP', '/singleProduct/149'],
-    ['MAXIMA GP3000', '20W-50', 'API SP', '/singleProduct/148'],
     ['EUROTEC GX7000', '0W-20', 'API SN/CF', '/singleProduct/58'],
-    ['EUROTEC GX7000', '5W-30', 'API SN/CF', '/singleProduct/59'],
-    ['EUROTEC GX7000', '5W-40', 'API SN/CF', '/singleProduct/60'],
-    ['DRIVE GL5000', '10W-40', 'API SL/CF', '/singleProduct/61'],
-    ['EVOLUTION G3000', '15W-40', 'API SG/CD', '/singleProduct/64'],
-    ['MAXIMA G3000', '20W-50', 'API SG/CD', '/singleProduct/68'],
     ['EUROTEC GTX7000', '0W-20', 'API SN/GF-5', '/singleProduct/69'],
-    ['EUROTEC GX5000', '10W-40', 'API SN/CF', '/singleProduct/72'],
-    ['DRIVE GL3000', '20W-50', 'API SL/CF', '/singleProduct/73'],
-    ['DRIVE GL3000', '15W-40', 'API SL/CF', '/singleProduct/74'],
-    ['X-TREME GJ3000', '15W-50', 'API SJ/CF', '/singleProduct/75'],
-    ['EUROTEC GX7000', '0W-30', 'API SN/CF', '/singleProduct/87'],
     ['EUROTEC GTX7000', '0W-30', 'API SN', '/singleProduct/88'],
     ['SP-TEC GP7000', '0W-30', 'API SP', '/singleProduct/89'],
+    ['EUROTEC GX7000', '0W-30', 'API SN/CF', '/singleProduct/87'],
     ['EUROTEC GTX7000', '0W-40', 'API SN', '/singleProduct/90'],
     ['SP-TEC GP7000', '0W-40', 'API SP', '/singleProduct/91'],
+    ['EUROTEC GX7000', '5W-30', 'API SN/CF', '/singleProduct/59'],
+    ['SP-TEC GP7000', '5W-30', 'API SP', '/singleProduct/150'],
+    ['EUROTEC GX7000', '5W-40', 'API SN/CF', '/singleProduct/60'],
+    ['SP-TEC GP5000', '10W-30', 'API SP', '/singleProduct/149'],
     ['X-TREME GJ5000', '10W-40', 'API SJ/CF', '/singleProduct/115'],
+    ['EUROTEC GX5000', '10W-40', 'API SN/CF', '/singleProduct/72'],
+    ['DRIVE GL5000', '10W-40', 'API SL/CF', '/singleProduct/61'],
+    ['EVOLUTION G3000', '15W-40', 'API SG/CD', '/singleProduct/64'],
+    ['DRIVE GL3000', '15W-40', 'API SL/CF', '/singleProduct/74'],
+    ['X-TREME GJ3000', '15W-50', 'API SJ/CF', '/singleProduct/75'],
+    ['DRIVE GL3000', '20W-50', 'API SL/CF', '/singleProduct/73'],
+    ['MAXIMA GP3000', '20W-50', 'API SP', '/singleProduct/148'],
+    ['MAXIMA G3000', '20W-50', 'API SG/CD', '/singleProduct/68'],
 ]
 
 const rows = products.map(([name, grade, spec, to]) => [
@@ -1307,7 +1309,7 @@ const CATALOGUE_PDF =
 
 export const educationDataEN = {
     heroTitle: 'Valesco Education & Knowledge Hub',
-    hero: img('hero.jpg'),
+    hero: eduOne,
     heading: 'Everything a car owner should know',
     intro: 'Click through these categories for clear, trustworthy and practical information about Valesco.',
     categories: [
@@ -1316,8 +1318,8 @@ export const educationDataEN = {
             crumb: 'Know Your Oil',
             title: "Motor Oil FAQ's & Viscosity Guide",
             text: "FAQ's, viscosities & engine oil guide",
-            image: img('faq.jpg'),
-            hero: img('faq-hero.jpg'),
+            image: eduTwo,
+            hero: eduThree,
             heroTitle: 'Know Your Oil with Our Engine Oil Guide',
             intro: 'Read our engine oil guide and get facts on motor oil. Our information will help you get to know your car better and keep it performing at its best.',
             articles: [
@@ -1325,7 +1327,7 @@ export const educationDataEN = {
                     id: '0w-motor-oil-and-viscosity-faqs',
                     title: 'Valesco Motor Oil and Viscosity Guide',
                     text: 'Understanding oil grades and choosing the right oil for your engine',
-                    image: img('0w-faq.jpg'),
+                    image: eduFour,
                     content: [
                         'Choosing motor oil starts with the requirements for your exact engine. Match the SAE viscosity, performance specification and any required vehicle manufacturer approval before selecting a product. This Valesco guide explains the grades in our passenger-car and light-commercial range, answers common maintenance questions and brings together all 20 products currently listed in this section of our catalogue.',
                     ],
@@ -1446,7 +1448,7 @@ export const educationDataEN = {
 
 export const educationData = {
     heroTitle: 'Образовательный центр и база знаний Valesco',
-    hero: img('hero.jpg'),
+    hero: eduOne,
     heading: 'Всё, что должен знать владелец автомобиля',
     intro: 'Выберите категорию, чтобы получить понятную, надёжную и практичную информацию о Valesco.',
     categories: [
@@ -1455,8 +1457,8 @@ export const educationData = {
             crumb: 'Узнайте всё о масле',
             title: 'Моторные масла: FAQ и руководство по вязкости',
             text: 'FAQ, вязкость и руководство по моторным маслам',
-            image: img('faq.jpg'),
-            hero: img('faq-hero.jpg'),
+            image: eduTwo,
+            hero: eduThree,
             heroTitle: 'Узнайте всё о масле с нашим руководством по моторным маслам',
             intro: 'Прочитайте наше руководство по моторным маслам и узнайте важные факты. Эта информация поможет вам лучше понять свой автомобиль и поддерживать его в наилучшем состоянии.',
             articles: [
@@ -1464,7 +1466,7 @@ export const educationData = {
                     id: '0w-motor-oil-and-viscosity-faqs',
                     title: 'Руководство Valesco по моторным маслам и вязкости',
                     text: 'Как понимать классы масел и выбрать подходящее масло для вашего двигателя',
-                    image: img('0w-faq.jpg'),
+                    image: eduFour,
                     content: [
                         'Выбор моторного масла начинается с требований к вашему конкретному двигателю. Прежде чем выбрать продукт, сопоставьте вязкость по SAE, спецификацию качества и необходимые допуски производителя автомобиля. В этом руководстве Valesco объясняются классы масел из нашей линейки для легковых и лёгких коммерческих автомобилей, даются ответы на частые вопросы по обслуживанию и собраны все 20 продуктов, которые сейчас указаны в этом разделе нашего каталога.',
                     ],
@@ -1583,7 +1585,6 @@ export const educationData = {
     ],
 }
 
-// Russian (default)
 export const getCategory = (categoryId) =>
     educationData.categories.find((c) => c.id === categoryId)
 
@@ -1593,7 +1594,6 @@ export const getArticle = (categoryId, articleId) => {
     return category && article ? { category, article } : null
 }
 
-// English
 export const getCategoryEN = (categoryId) =>
     educationDataEN.categories.find((c) => c.id === categoryId)
 
