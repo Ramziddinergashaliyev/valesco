@@ -1308,7 +1308,7 @@ const CATALOGUE_PDF =
     'https://backend.valescooil.com/uploads/files/1791357830848-73451935.pdf'
 
 export const educationDataEN = {
-    heroTitle: 'Valesco Education & Knowledge Hub',
+    heroTitle: 'Valesco oil Education & Knowledge Hub',
     hero: eduOne,
     heading: 'Everything a car owner should know',
     intro: 'Click through these categories for clear, trustworthy and practical information about Valesco.',
